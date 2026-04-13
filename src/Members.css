@@ -1,0 +1,13 @@
+.membercard{
+    padding: 20px;
+    background-color: orange;
+    color: white;
+    width: 200px;
+    
+    
+
+}
+.name{
+    color: brown;
+    font-weight: bold;
+}

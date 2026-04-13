@@ -1,0 +1,17 @@
+.Class{
+  display: flex;
+  justify-content: flex-start;
+
+  gap: 20px;
+   
+  flex-wrap: wrap;
+  height: 400px;
+ 
+  overflow: scroll;
+
+  
+  
+
+
+
+}

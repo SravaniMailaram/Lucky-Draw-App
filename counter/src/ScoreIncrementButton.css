@@ -1,0 +1,17 @@
+ 
+
+
+.scoreButton{
+  padding: 10px 30px;
+  background-color: rgba(127, 255, 212, 0.637);
+  margin: 10px;
+  color: black;
+  border: none;
+
+
+  
+}
+.scoreButton:hover{
+  cursor: pointer;
+  background-color: rgba(179, 20, 182, 0.216);
+}
